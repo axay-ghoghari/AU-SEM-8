@@ -1,0 +1,148 @@
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.msda-title {
+    font-family: var(--font-poppins-medium);
+    font-size: var(--text-size-xxx-large);
+    line-height: 36px;
+    margin-bottom: 10px;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.left-part-card {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.right-part-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 50%;
+}
+
+.assesssment-container {
+    margin-bottom: 16px;
+    margin-left: 12px;
+}
+
+.section-title {
+    font-family: var(--font-poppins-medium);
+    line-height: 24px;
+}
+
+.assessment-stats-conatiner {
+    display: flex;
+}
+
+.screener-stats {
+    flex: 1;
+}
+
+.diagnostics-stats {
+    flex: 1
+}
+
+.diagnostics-title {
+    flex: 1;
+}
+ 
+.stats-title {
+    font-family: var(--font-poppins);
+    font-size: var(--text-size-xx-small);
+    line-height: 24px;
+    color: var(--grayDusty);
+}
+
+.value {
+    font-size: var(--text-size-large);
+    color: var(--grayDusty);
+
+    span {
+        font-weight: var(--font-weight-semi-bold);
+        color: var(--grayDarker);
+    }
+}
+
+.horizontal-line {
+    border: none;
+    height: 1px;
+    background-color: var(--grayLight);
+}
+
+.screener-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 16px;
+    margin-left: 12px;
+}
+
+.screener-performance-title {
+    margin-bottom: 16px;
+}
+
+
+.vertical-line {
+    border-left: 1px solid;
+    border-color: var(--grayLight);
+    display: flex;
+}
+
+.donut-chart-container {
+    height: 100%;
+}
+
+@media screen and (max-width : 768px) {
+    .container {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .msda-title {
+        align-self: flex-start;
+    }
+
+    .row {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .left-part-card {
+        width: 100%;
+    }
+
+    .assesssment-container {
+        margin-left: 0px;
+    }
+
+    .screener-container {
+        margin-left: 0px;
+    }
+
+    .right-part-card {  
+        width: 100%;
+    }
+
+    .vertical-line {
+        height: 1px;
+        background-color: var(--grayLight);
+        width: 100%;
+    }
+}
+
+@media screen and (max-width : 790px) {
+    .row {
+        gap: 12px;
+    }
+}

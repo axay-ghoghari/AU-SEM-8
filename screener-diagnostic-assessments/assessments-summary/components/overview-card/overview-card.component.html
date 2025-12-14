@@ -1,0 +1,52 @@
+<div class="container">
+    <div class="msda-title">
+        {{ 'overview-card.header' | translate }}
+    </div>
+    <div class="row">
+        <div class="left-part-card">
+            <div class="assesssment-container">
+                <div class="section-title">
+                    {{ 'overview-card.assessment-submitted' | translate }}
+                </div>
+                <div class="assessment-stats-conatiner">
+                    <div class="screener-stats">
+                        <div class="stats-title">
+                            {{ 'overview-card.screeners' | translate }}
+                        </div>
+                        <div class="value">
+                            <span>{{ datasetAssesssment[0].value.toLocaleString() }}</span>
+                            /{{ datasetAssesssment[0].total.toLocaleString() }}
+                        </div>
+                    </div>
+                    <div class="diagnostics-stats">
+                        <div class="stats-title">
+                            {{ 'overview-card.diagnostics' | translate }}
+                        </div>
+                        <div class="value">
+                            <span>{{ datasetAssesssment[1].value.toLocaleString() }}</span>
+                            /{{ datasetAssesssment[1].total.toLocaleString() }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="horizontal-line">&nbsp;</div>
+            <div class="screener-container">
+                <div class="section-title screener-performance-title">
+                    {{ 'overview-card.screener-performance' | translate }}
+                </div>
+                <div class="mini-bar-chart-container">
+                    <app-mini-bar-chart [data]="dataSet"></app-mini-bar-chart>
+                </div>
+            </div>
+        </div>
+        <div class="vertical-line">&nbsp;</div>
+        <div class="right-part-card">
+            <div class="section-title diagnostics-title">
+                {{ 'overview-card.diagnostics-performance' | translate }}
+            </div>
+            <div class="donut-chart-container">
+                <app-donut-chart [data]="dataSetPie" [colors]="coloursPie"></app-donut-chart>
+            </div>
+        </div>
+    </div>
+</div>

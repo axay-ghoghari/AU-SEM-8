@@ -1,0 +1,112 @@
+<div class="filters-card">
+    <div class="save-load">
+        <!-- Placeholder button, will be changed @SavvasAshishPal -->
+        <button>Save/Load</button>
+    </div>
+    <div class="single-select">
+        <div class="single-select-item school-year">
+            <realize-reports-cel-single-select
+                class="form-item"
+                [secondaryLabel]="'filters.school-year' | translate"
+                [menuList]="schoolYearList"
+                data-placeholder="{{ selectedSchoolYearLabel }}"
+                [selected]="selectedSchoolYear"
+                data-primary="true"
+                (celSingleSelect)="onSelectSchoolYear($event)"
+            ></realize-reports-cel-single-select>
+        </div>
+        <div class="single-select-item program-family">
+            <realize-reports-cel-single-select
+                class="form-item"
+                [secondaryLabel]="'filters.program-family' | translate"
+                [menuList]="programFamilyList"
+                data-placeholder="{{ selectedProgramFamilyLabel }}"
+                [selected]="selectedProgramFamily"
+                data-primary="true"
+                (celSingleSelect)="onSelectProgramFamily($event)"
+            ></realize-reports-cel-single-select>
+        </div>
+        <div class="single-select-item run-reports">
+            <realize-reports-cel-button
+                (click)="handleRunReports()"
+                data-label="{{ 'realize-reports.run-report' | translate }}"
+            ></realize-reports-cel-button>
+        </div>
+    </div>
+    <div class="filter-dropdown">
+        <div class="filter-icon">
+            <button class="filter-button" (click)="onAccordionToggle()">
+                <realize-reports-cel-icon
+                    class="filter-button-icon"
+                    [attr.data-aria-label]="
+                        isFiltersAccordionExpanded
+                            ? ('filters.caret-down' | translate)
+                            : ('filters.caret-right' | translate)
+                    "
+                    [attr.data-icon-type]="isFiltersAccordionExpanded ? Alignment.DOWN : Alignment.LEFT"
+                    [attr.data-name]="accordionToggleState"
+                    [attr.data-color]="Colors.COLOR_GRAY_DARKER"
+                ></realize-reports-cel-icon>
+                <span class="filter-button-label">{{ 'realize-reports.filters' | translate }}</span>
+            </button>
+            <label class="filter-label" *ngIf="!isFiltersAccordionExpanded">
+                <span>
+                    All {{ 'filters.programs' | translate }}, All {{ 'filters.schools' | translate }}, All
+                    {{ 'filters.teachers' | translate }}, All {{ 'filters.classes' | translate }}
+                </span>
+            </label>
+        </div>
+        <div class="container" *ngIf="isFiltersAccordionExpanded">
+            <div class="multi-select">
+                <div class="multi-select-box">
+                    <realize-reports-cel-multi-select
+                        class="form-item"
+                        data-header="{{ 'filters.programs' | translate }}"
+                        [menuList]="programsList"
+                        showFieldLabel="true"
+                        data-primary="true"
+                        [sendIdList]="true"
+                        (celMultiSelectChange)="onSelectProgramsDropdown($event)"
+                        (celMultiSelectApplyButtonClicked)="onApplyProgramsDropdown()"
+                    ></realize-reports-cel-multi-select>
+                </div>
+                <div class="multi-select-box">
+                    <realize-reports-cel-multi-select
+                        class="form-item"
+                        data-header="{{ 'filters.schools' | translate }}"
+                        [menuList]="schoolsList"
+                        showFieldLabel="true"
+                        data-primary="true"
+                        [sendIdList]="true"
+                        (celMultiSelectChange)="onSelectSchoolsDropdown($event)"
+                        (celMultiSelectApplyButtonClicked)="onApplySchoolsDropdown()"
+                    ></realize-reports-cel-multi-select>
+                </div>
+                <div class="multi-select-box">
+                    <realize-reports-cel-multi-select
+                        class="form-item"
+                        data-header="{{ 'filters.teachers' | translate }}"
+                        [menuList]="teachersList"
+                        showFieldLabel="true"
+                        data-primary="true"
+                        [sendIdList]="true"
+                        (celMultiSelectChange)="onSelectTeachersDropdown($event)"
+                        (celMultiSelectApplyButtonClicked)="onApplyTeachersDropdown()"
+                    ></realize-reports-cel-multi-select>
+                </div>
+                <div class="multi-select-box">
+                    <realize-reports-cel-multi-select
+                        class="form-item"
+                        data-header="{{ 'filters.classes' | translate }}"
+                        [menuList]="classesList"
+                        showFieldLabel="true"
+                        data-primary="true"
+                        [sendIdList]="true"
+                        (celMultiSelectChange)="onSelectClassesDropdown($event)"
+                        (celMultiSelectApplyButtonClicked)="onApplyClassesDropdown()"
+                    ></realize-reports-cel-multi-select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

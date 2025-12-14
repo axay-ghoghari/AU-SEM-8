@@ -1,0 +1,124 @@
+@import '../../../../../styles/utilities/media-queries.scss';
+
+.filters-card {
+    .save-load {
+        width: 100%;
+        text-align: right;
+
+        button {
+            background-color: transparent;
+            font-family: inherit;
+            outline: none;
+            border: none;
+            color: var(--black);
+        }
+    }
+
+    .form-item {
+        width: auto;
+        min-width: 100%;
+    }
+
+    .single-select {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 16px;
+        flex-wrap: wrap;
+        --single-select-max-width: 100%;
+        --single-select-width: 100%;
+        --single-select-label-width: 100%;
+        --single-select-label-max-width: 100%;
+        --button-padding: 6px 16px;
+
+        &-item {
+            width: 100%;
+        }
+
+        .school-year {
+            flex: 0.4;
+        }
+
+        .program-family {
+            flex: 1;
+
+            @include mq-up-to(large) {
+                flex: 0.7;
+            }
+        }
+
+        .run-reports {
+            min-width: 120px;
+            max-height: 90%;
+            width: fit-content;
+        }
+    }
+
+    .filter {
+        &-dropdown {
+            margin-top: 28px;
+            margin-left: 15px;
+            transition: 1s all ease-in;
+        }
+
+        &-icon {
+            display: flex;
+            align-items: center;
+            --icon-label-font-size: var(--text-size-small);
+        }
+
+        &-label {
+            font-size: var(--text-size-normal);
+            padding-left: 8px;
+            font-weight: var(--font-weight-regular);
+            margin-top: -1px;
+        }
+
+        &-button {
+            display: flex;
+            align-items: center;
+            background-color: transparent;
+            color: var(--grayDarker);
+            margin: 0;
+            padding: 0;
+            border: none;
+            font-size: var(--text-size-small);
+            font-weight: var(--font-weight-semi-bold);
+            font-family: var(--font-poppins);
+            letter-spacing: var(--letter-spacing-xx-small);
+
+            &-label {
+                padding-left: 16px;
+            }
+
+            &-icon {
+                margin-top: -1px;
+            }
+
+            &:hover {
+                cursor: pointer;
+                color: var(--blue);
+            }
+        }
+    }
+
+    .container {
+        padding: 10px 0 0 35px;
+    }
+
+    .multi-select {
+        display: flex;
+        width: 100%;
+        --multi-select-max-width: 100%;
+        --multi-select-width: 100%;
+        --multi-select-label-width: 100%;
+        --multi-select-label-max-width: 100%;
+        --multi-select-min-width: 100px;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .multi-select-box {
+        width: calc(50% - 8px);
+    }
+}

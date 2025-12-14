@@ -1,0 +1,14 @@
+.screener-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.screener-main {
+    flex: 1;    
+}
+
+@media screen and (max-width : 1024px) {
+    .screener-main {
+        width: 100%;
+    }
+}

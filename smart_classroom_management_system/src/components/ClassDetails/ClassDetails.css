@@ -1,0 +1,224 @@
+.root {
+    /* background-color: red; */
+    padding: 20px;
+}
+.banner-top {
+    background-image: url("https://gstatic.com/classroom/themes/img_bookclub.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #32AC71;
+    border: 1px solid #32AC71;
+    border-radius: 0.5rem;
+    width: 80%;
+    height: 200px;
+    margin: 0 auto;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}
+.banner-top span svg {
+    font-size: 20px;
+}
+.main-content {
+    /* background-color: tomato; */
+    width: 80%;
+    /* height: 100%; */
+    margin: 10px auto;
+    padding-top: 20px;
+    display: flex;
+}
+.main-content .class-notice {
+    width: 20%;
+    height: 100px;
+}
+.main-content .class-notice h2 {
+    letter-spacing: .01785714em;
+    font-family: 'Google Sans',Roboto,Arial,sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    color: #3c4043;
+    text-transform: none;
+}
+.main-content .class-notice span {
+    color: rgba(0,0,0,0.549);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+}
+.main-content .class-contents {
+    width: 80%;
+    height: auto;
+}
+.class-input-box {
+    border-radius: 0.5rem;
+    padding: 10px;
+}
+.demo-editor {
+    padding-left: 15px;
+    background-color: #F1F3F4;
+    min-height: 100px!important;
+}
+.upload-file-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    margin-bottom: 10px;
+    border: .0625rem solid #dadce0;
+    border-radius: 0.5rem;
+}
+.uploaded-file {
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+.uploaded-file video {
+    margin-right: 2px;
+}
+.uploaded-file .file-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* align-items: center; */
+    width: 100%;
+    padding: 20px;
+    border-left: .0625rem solid #e0e0e0;
+}
+.uploaded-file .file-info h5 {
+    letter-spacing: .00625em;
+    font-family: 'Google Sans',Roboto,Arial,sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+    color: #3c4043;
+}
+.uploaded-file .file-info span {
+    letter-spacing: .01428571em;
+    font-family: Roboto,Arial,sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    color: #5f6368;
+}
+.upload-file-container .file-delete-icon {
+    font-size: 22px;
+    margin-right: 20px;
+}
+.btn-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.file {
+    opacity: 0;
+    width: 0.1px;
+    height: 0.1px;
+    position: absolute;
+}
+.class-content {
+    border-radius: 0.5rem;
+}
+.publisher-info {
+    display: flex;
+    align-items: center;
+    margin: 5px 20px;
+}
+.publisher-name h5 {
+    letter-spacing: .01785714em;
+    font-family: 'Google Sans',Roboto,Arial,sans-serif;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.25rem;
+    color: #3c4043;
+    text-transform: none;
+}
+.publisher-name span {
+    color: rgba(0,0,0,0.549);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+}
+.content-text {
+    margin: 0 20px;
+}
+.attached-contents {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+/* .attached-contents > * {
+    display: flex;
+    flex: 46%;
+    height: 150px;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin: 2%;
+} */
+.attached-content {
+    display: flex;
+    flex: 46%;
+    height: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 2%;
+}
+.attached-thumbnail {
+    width: 30%;
+    height: 100%;
+    /* width: 30%;
+    height: 100%; */
+}
+.attached-thumbnail > * {
+    width: 100%;
+    height: 100%;
+}
+.attach-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* width: 50%; */
+    padding: 10px;
+    overflow: hidden;
+}
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media (max-width: 800px) {
+    .attached-contents > * {
+        flex: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+    .attached-contents > * {
+        flex: 100%;
+        max-width: 100%;
+    }
+}
+.comment-form-box {
+    display: flex;
+    /* padding: 10px; */
+    /* background-color: red; */
+    align-items: center;
+    margin: 20px;
+}
+
+.comment-input-container {
+    display: flex;
+    border-radius: 1rem;
+    flex: 1;
+    height: 40px;
+    padding: 5px;
+    overflow: hidden;
+    align-items: center;
+}
+.comment-input-container input {
+    flex: 1;
+    height: 100%;
+    border: none;
+}
+.comment-input-container input:focus {
+    outline: none;
+}
